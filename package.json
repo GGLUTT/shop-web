@@ -1,0 +1,28 @@
+{
+  "name": "constructor-shop",
+  "version": "1.0.0",
+  "description": "Інтернет-магазин конструкторів та іграшок",
+  "main": "index.html",
+  "scripts": {
+    "deploy": "gh-pages -d .",
+    "predeploy": "echo 'Preparing for deployment...'",
+    "start": "live-server --port=3000"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/GGLUTT/shop-web.git"
+  },
+  "keywords": [
+    "shop",
+    "constructor",
+    "toys",
+    "ecommerce"
+  ],
+  "author": "GGLUTT",
+  "license": "MIT",
+  "devDependencies": {
+    "gh-pages": "^6.1.1",
+    "live-server": "^1.2.2"
+  },
+  "homepage": "https://gglutt.github.io/shop-web/"
+}

@@ -1,0 +1,19 @@
+User-agent: *
+Allow: /
+
+# Sitemap
+Sitemap: https://svitdtv.shop/sitemap.xml
+
+# Disallow crawling of admin areas (if any in future)
+Disallow: /admin/
+Disallow: /private/
+
+# Allow crawling of images
+Allow: /img/
+
+# Allow crawling of styles and scripts
+Allow: /styles/
+Allow: /scripts/
+
+# Crawl-delay for polite crawling
+Crawl-delay: 1
